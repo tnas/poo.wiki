@@ -14,4 +14,4 @@ A primeira linha contém cinco inteiros Xi (0 ≤ Xi ≤ 1 para i = 1,2, ..., 5)
 ### Saída
 Retorne uma String representando se os conectores são compatíveis ou não. Se forem compatíveis, retorne a letra maiúscula “Y”; caso contrário, retorne a letra maiúscula “N”.
 
-https://github.com/tnas/poo/blob/master/resources/automated-machine-sample.png
+![](https://github.com/tnas/poo/blob/master/resources/automated-machine-sample.png)
