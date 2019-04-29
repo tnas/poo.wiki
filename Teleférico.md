@@ -4,7 +4,7 @@ primeira com 8 alunos e um monitor; a segunda com 6 alunos e um monitor; e a ter
 
 ![](https://github.com/tnas/poo/blob/master/resources/teleferico-problem.png)
 
-Dados como entrada a capacidade C da cabine e o número total A de alunos, você deve escrever um programa para calcular o número máximo de viagens do teleféico.
+Dados como entrada a capacidade C da cabine e o número total A de alunos, você deve escrever um programa para calcular o número máximo de viagens do teleférico.
 
 ### Entrada
 A primeira linha da entrada contém um inteiro C, representando a capacidade da cabine (2 <= C <= 100). A segunda linha da entrada contém um inteiro A, representando o número total de alunos na turma (1 <= A <= 1000).
